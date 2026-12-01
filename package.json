@@ -3,7 +3,7 @@
     "dev": "wrangler dev"
   },
   "devDependencies": {
-    "wrangler": "^4.160.0"
+    "wrangler": "^4.169.1"
   },
   "overrides": {
     "@actions/github": {
@@ -14,6 +14,9 @@
     },
     "typescript-eslint": {
       "minimatch": "^11.0.1"
+    },
+    "eslint": {
+      "cross-spawn": "^7.1.2"
     }
   }
 }
