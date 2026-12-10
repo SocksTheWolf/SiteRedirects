@@ -3,7 +3,7 @@
     "dev": "wrangler dev"
   },
   "devDependencies": {
-    "wrangler": "^4.171.1"
+    "wrangler": "^4.172.1"
   },
   "overrides": {
     "@actions/github": {
